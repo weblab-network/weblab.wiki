@@ -1,1 +1,32 @@
-Welcome to the weblab wiki!
+# Weblab help
+
+[Help index](https://github.com/weblab-network/weblab/wiki/Home) · [Project overview](https://github.com/weblab-network/weblab/blob/main/README.md)
+
+Start with [installation](https://github.com/weblab-network/weblab/wiki/Installation), then build a small lab using the
+[starter exercise](https://github.com/weblab-network/weblab/blob/main/examples/starter.md). These pages describe the current
+workspace and its supported profiles.
+
+## User guide
+
+1. [Installation and upgrades](https://github.com/weblab-network/weblab/wiki/Installation) — Docker, native Linux, KVM and remote access.
+2. [Images and device profiles](https://github.com/weblab-network/weblab/wiki/Device-profiles) — supported releases, ports, boot and saving.
+3. [Topology and window arrangement](https://github.com/weblab-network/weblab/wiki/Topology) — cabling, panels, zoom, fullscreen and tiling.
+4. [Consoles](https://github.com/weblab-network/weblab/wiki/Consoles) — tabs, floating windows, mobile keys, clipboard and shared input locks.
+5. [Instructions viewer](https://github.com/weblab-network/weblab/wiki/Instructions) — read Markdown/text exercises inside the workspace.
+6. [Link failures](https://github.com/weblab-network/weblab/wiki/Link-failures) — directional frame loss and supported carrier controls.
+7. [Saving and restoring labs](https://github.com/weblab-network/weblab/wiki/Saving-and-restoring-labs) — JSON, configuration snippets, ZIP, logs and state precedence.
+8. [Creating practice labs](https://github.com/weblab-network/weblab/wiki/Creating-practice-labs) — topology JSON contract and authoring guidance.
+9. [Troubleshooting](https://github.com/weblab-network/weblab/wiki/Troubleshooting) — common setup, console, storage and networking issues.
+10. [Supported scope and limitations](https://github.com/weblab-network/weblab/wiki/Supported-scope) — deployment boundaries and known gaps.
+
+## Examples and contributors
+
+- [Starter lab](https://github.com/weblab-network/weblab/blob/main/examples/starter.md) and [JSON](https://github.com/weblab-network/weblab/blob/main/examples/starter.json).
+- [OSPF practice](https://github.com/weblab-network/weblab/blob/main/examples/ospf-practice.md) and [JSON](https://github.com/weblab-network/weblab/blob/main/examples/ospf-practice.json).
+- [Development and testing](https://github.com/weblab-network/weblab/wiki/Development).
+- [Agent instructions](https://github.com/weblab-network/weblab/blob/main/AGENTS.md).
+- [Third-party notices](https://github.com/weblab-network/weblab/blob/main/THIRD_PARTY.md).
+
+An offline copy of this help is included in the source repository under `docs/`.
+The built-in Instructions viewer opens one file at a time; use **Open file**
+for another chapter.
