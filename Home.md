@@ -19,6 +19,9 @@ workspace and its supported profiles.
 9. [Troubleshooting](https://github.com/weblab-network/weblab/wiki/Troubleshooting) — common setup, console, storage and networking issues.
 10. [Supported scope and limitations](https://github.com/weblab-network/weblab/wiki/Supported-scope) — deployment boundaries and known gaps.
 
+[Prebuilt container images and EXOS demo](https://github.com/weblab-network/weblab/wiki/Container-images-and-EXOS-demo) provide an alternative
+to building locally, including a ready-configured introductory lab.
+
 ## Examples and contributors
 
 - [Starter lab](https://github.com/weblab-network/weblab/blob/main/examples/starter.md) and [JSON](https://github.com/weblab-network/weblab/blob/main/examples/starter.json).
