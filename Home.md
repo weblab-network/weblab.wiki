@@ -25,6 +25,7 @@ to building locally, including a wired introductory topology and bundled EXOS im
 ## Examples and contributors
 
 - [Starter lab](https://github.com/weblab-network/weblab/blob/main/examples/starter.md) and [JSON](https://github.com/weblab-network/weblab/blob/main/examples/starter.json).
+- [FRR OSPF practice](https://github.com/weblab-network/weblab/blob/main/examples/frr-ospf.md) and [JSON](https://github.com/weblab-network/weblab/blob/main/examples/frr-ospf.json), without KVM/vendor images.
 - [OSPF practice](https://github.com/weblab-network/weblab/blob/main/examples/ospf-practice.md) and [JSON](https://github.com/weblab-network/weblab/blob/main/examples/ospf-practice.json).
 - [Development and testing](https://github.com/weblab-network/weblab/wiki/Development).
 - [Agent instructions](https://github.com/weblab-network/weblab/blob/main/AGENTS.md).
