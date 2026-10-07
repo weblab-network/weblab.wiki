@@ -1,5 +1,9 @@
 # Consoles, shared sessions and floating windows
 
+External agents can observe and optionally type through the same shared console
+using the [MCP console tools](https://github.com/weblab-network/weblab/wiki/AI-assistants-and-MCP#shared-console-access). They respect
+input locks and never automatically take over a browser's lock.
+
 [Help index](https://github.com/weblab-network/weblab/wiki/Home) · [Project overview](https://github.com/weblab-network/weblab/blob/main/README.md)
 
 ## Opening and closing consoles

@@ -16,8 +16,10 @@ workspace and its supported profiles.
 6. [Link failures](https://github.com/weblab-network/weblab/wiki/Link-failures) — directional frame loss and supported carrier controls.
 7. [Saving and restoring labs](https://github.com/weblab-network/weblab/wiki/Saving-and-restoring-labs) — JSON, configuration snippets, ZIP, logs and state precedence.
 8. [Creating practice labs](https://github.com/weblab-network/weblab/wiki/Creating-practice-labs) — topology JSON contract and authoring guidance.
-9. [Troubleshooting](https://github.com/weblab-network/weblab/wiki/Troubleshooting) — common setup, console, storage and networking issues.
-10. [Supported scope and limitations](https://github.com/weblab-network/weblab/wiki/Supported-scope) — deployment boundaries and known gaps.
+9. [Storage monitoring](https://github.com/weblab-network/weblab/wiki/Storage) — filesystem warnings, per-node usage and growth measurements.
+10. [AI assistants and MCP](https://github.com/weblab-network/weblab/wiki/AI-assistants-and-MCP) — optional agent discovery, topology previews and approved starts.
+11. [Troubleshooting](https://github.com/weblab-network/weblab/wiki/Troubleshooting) — common setup, console, storage and networking issues.
+12. [Supported scope and limitations](https://github.com/weblab-network/weblab/wiki/Supported-scope) — deployment boundaries and known gaps.
 
 [Prebuilt container images and EXOS demo](https://github.com/weblab-network/weblab/wiki/Container-images-and-EXOS-demo) provide an alternative
 to building locally, including a wired introductory topology and bundled EXOS image.
@@ -25,6 +27,7 @@ to building locally, including a wired introductory topology and bundled EXOS im
 ## Examples and contributors
 
 - [Starter lab](https://github.com/weblab-network/weblab/blob/main/examples/starter.md) and [JSON](https://github.com/weblab-network/weblab/blob/main/examples/starter.json).
+- [LL2S RSTP/VLAN practice](https://github.com/weblab-network/weblab/blob/main/examples/ll2s-rstp.md) and [JSON](https://github.com/weblab-network/weblab/blob/main/examples/ll2s-rstp.json).
 - [FRR OSPF practice](https://github.com/weblab-network/weblab/blob/main/examples/frr-ospf.md) and [JSON](https://github.com/weblab-network/weblab/blob/main/examples/frr-ospf.json), without KVM/vendor images.
 - [OSPF practice](https://github.com/weblab-network/weblab/blob/main/examples/ospf-practice.md) and [JSON](https://github.com/weblab-network/weblab/blob/main/examples/ospf-practice.json).
 - [Development and testing](https://github.com/weblab-network/weblab/wiki/Development).
