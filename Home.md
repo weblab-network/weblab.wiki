@@ -18,8 +18,9 @@ workspace and its supported profiles.
 8. [Creating practice labs](https://github.com/weblab-network/weblab/wiki/Creating-practice-labs) — topology JSON contract and authoring guidance.
 9. [Storage monitoring](https://github.com/weblab-network/weblab/wiki/Storage) — filesystem warnings, per-node usage and growth measurements.
 10. [AI assistants and MCP](https://github.com/weblab-network/weblab/wiki/AI-assistants-and-MCP) — optional agent discovery, topology previews and approved starts.
-11. [Troubleshooting](https://github.com/weblab-network/weblab/wiki/Troubleshooting) — common setup, console, storage and networking issues.
-12. [Supported scope and limitations](https://github.com/weblab-network/weblab/wiki/Supported-scope) — deployment boundaries and known gaps.
+11. [Agent window](https://github.com/weblab-network/weblab/wiki/Agent-window) — optional Ollama/OpenAI conversations, previews and approved lab/console actions.
+12. [Troubleshooting](https://github.com/weblab-network/weblab/wiki/Troubleshooting) — common setup, console, storage and networking issues.
+13. [Supported scope and limitations](https://github.com/weblab-network/weblab/wiki/Supported-scope) — deployment boundaries and known gaps.
 
 [Prebuilt container images and EXOS demo](https://github.com/weblab-network/weblab/wiki/Container-images-and-EXOS-demo) provide an alternative
 to building locally, including a wired introductory topology and bundled EXOS image.

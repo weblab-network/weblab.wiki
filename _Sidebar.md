@@ -12,6 +12,7 @@
 - [Storage](https://github.com/weblab-network/weblab/wiki/Storage)
 - [Creating practice labs](https://github.com/weblab-network/weblab/wiki/Creating-practice-labs)
 - [AI assistants and MCP](https://github.com/weblab-network/weblab/wiki/AI-assistants-and-MCP)
+- [Agent window](https://github.com/weblab-network/weblab/wiki/Agent-window)
 - [Troubleshooting](https://github.com/weblab-network/weblab/wiki/Troubleshooting)
 - [Supported scope](https://github.com/weblab-network/weblab/wiki/Supported-scope)
 - [Development](https://github.com/weblab-network/weblab/wiki/Development)
