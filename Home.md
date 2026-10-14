@@ -6,13 +6,19 @@ Start with [installation](https://github.com/weblab-network/weblab/wiki/Installa
 [starter exercise](https://github.com/weblab-network/weblab/blob/main/examples/starter.md). These pages describe the current
 workspace and its supported profiles.
 
+Release notes: [v0.7.0](https://github.com/weblab-network/weblab/blob/main/docs/releases/v0.7.0.md), [v0.6.0](https://github.com/weblab-network/weblab/blob/main/docs/releases/v0.6.0.md),
+[v0.5.1](https://github.com/weblab-network/weblab/blob/main/docs/releases/v0.5.1.md). Authentication and shared instructions are available starting with v0.7.0.
+
 ## User guide
+
+[Optional authentication and roles](https://github.com/weblab-network/weblab/wiki/Authentication-and-roles) — fixed accounts, login,
+writer/reader permissions, admin activity records and current integration limits.
 
 1. [Installation and upgrades](https://github.com/weblab-network/weblab/wiki/Installation) — Docker, native Linux, KVM and remote access.
 2. [Images and device profiles](https://github.com/weblab-network/weblab/wiki/Device-profiles) — supported releases, ports, boot and saving.
 3. [Topology and window arrangement](https://github.com/weblab-network/weblab/wiki/Topology) — cabling, panels, zoom, fullscreen and tiling.
 4. [Consoles](https://github.com/weblab-network/weblab/wiki/Consoles) — tabs, floating windows, mobile keys, clipboard and shared input locks.
-5. [Instructions viewer](https://github.com/weblab-network/weblab/wiki/Instructions) — read Markdown/text exercises inside the workspace.
+5. [Instructions viewer](https://github.com/weblab-network/weblab/wiki/Instructions) — preview Markdown/text exercises and publish them to all stations.
 6. [Link failures](https://github.com/weblab-network/weblab/wiki/Link-failures) — directional frame loss and supported carrier controls.
 7. [Saving and restoring labs](https://github.com/weblab-network/weblab/wiki/Saving-and-restoring-labs) — JSON, configuration snippets, ZIP, logs and state precedence.
 8. [Creating practice labs](https://github.com/weblab-network/weblab/wiki/Creating-practice-labs) — topology JSON contract and authoring guidance.
