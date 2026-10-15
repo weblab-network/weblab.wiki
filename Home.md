@@ -6,7 +6,7 @@ Start with [installation](https://github.com/weblab-network/weblab/wiki/Installa
 [starter exercise](https://github.com/weblab-network/weblab/blob/main/examples/starter.md). These pages describe the current
 workspace and its supported profiles.
 
-Release notes: [v0.8.0](https://github.com/weblab-network/weblab/blob/main/docs/releases/v0.8.0.md), [v0.7.0](https://github.com/weblab-network/weblab/blob/main/docs/releases/v0.7.0.md), [v0.6.0](https://github.com/weblab-network/weblab/blob/main/docs/releases/v0.6.0.md),
+Release notes: [v0.8.1](https://github.com/weblab-network/weblab/blob/main/docs/releases/v0.8.1.md), [v0.8.0](https://github.com/weblab-network/weblab/blob/main/docs/releases/v0.8.0.md), [v0.7.0](https://github.com/weblab-network/weblab/blob/main/docs/releases/v0.7.0.md), [v0.6.0](https://github.com/weblab-network/weblab/blob/main/docs/releases/v0.6.0.md),
 [v0.5.1](https://github.com/weblab-network/weblab/blob/main/docs/releases/v0.5.1.md). Authentication and shared instructions are available starting with v0.7.0.
 
 ## User guide
