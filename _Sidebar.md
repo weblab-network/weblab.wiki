@@ -6,6 +6,7 @@
 - [Container images and EXOS demo](https://github.com/weblab-network/weblab/wiki/Container-images-and-EXOS-demo)
 - [Device profiles](https://github.com/weblab-network/weblab/wiki/Device-profiles)
 - [Topology](https://github.com/weblab-network/weblab/wiki/Topology)
+- [Internet cloud](https://github.com/weblab-network/weblab/wiki/Internet-cloud)
 - [Consoles](https://github.com/weblab-network/weblab/wiki/Consoles)
 - [Instructions](https://github.com/weblab-network/weblab/wiki/Instructions)
 - [Link failures](https://github.com/weblab-network/weblab/wiki/Link-failures)
