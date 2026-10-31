@@ -8,6 +8,7 @@
 - [Topology](https://github.com/weblab-network/weblab/wiki/Topology)
 - [Internet cloud](https://github.com/weblab-network/weblab/wiki/Internet-cloud)
 - [Consoles](https://github.com/weblab-network/weblab/wiki/Consoles)
+- [External SSH access](https://github.com/weblab-network/weblab/wiki/External-SSH-access)
 - [Instructions](https://github.com/weblab-network/weblab/wiki/Instructions)
 - [Link failures](https://github.com/weblab-network/weblab/wiki/Link-failures)
 - [Saving and restoring labs](https://github.com/weblab-network/weblab/wiki/Saving-and-restoring-labs)
