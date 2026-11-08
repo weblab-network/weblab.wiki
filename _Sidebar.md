@@ -2,6 +2,7 @@
 
 - [Home](https://github.com/weblab-network/weblab/wiki/Home)
 - [Installation](https://github.com/weblab-network/weblab/wiki/Installation)
+- [ARM64 container labs](https://github.com/weblab-network/weblab/wiki/ARM64-container-labs)
 - [Authentication and roles](https://github.com/weblab-network/weblab/wiki/Authentication-and-roles)
 - [Container images and EXOS demo](https://github.com/weblab-network/weblab/wiki/Container-images-and-EXOS-demo)
 - [Device profiles](https://github.com/weblab-network/weblab/wiki/Device-profiles)
